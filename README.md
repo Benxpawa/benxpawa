@@ -15,5 +15,3 @@
 -->
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra&layout=compact&theme=radical)
 
-
-<a href="https://embed-countdown.onlinealarmkur.com/zh-cn/#2025-06-23T00:00:00@Asia%2FShanghai" title="戳我查看！" target="_blank">中考倒计时！</a>
